@@ -87,6 +87,34 @@
       text-transform: uppercase;
       letter-spacing: 0.5px;
     }
+      .footer-icon-circle {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 38px;
+            height: 38px;
+            background: rgba(255,255,255,0.06);
+            border-radius: 50%;
+            margin-right: 10px;
+            font-size: 1.2rem;
+            color: #ffc107;
+        }
+        .contact-line {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 0.8rem;
+        }
+        .contact-line i {
+            color: #ffc107;
+            font-size: 1.3rem;
+            margin-top: 3px;
+            width: 24px;
+        }
+        .contact-line span {
+            color: #c8d6ec;
+        }
+
     @media (max-width: 768px) {
       .contact-wrapper { padding: 1.8rem 1.2rem; }
       .info-box { padding: 1.5rem 1.2rem; }

@@ -79,9 +79,8 @@ body{
             display: inline-block;
             width: 30px;
             height: 2px;
-            background-color: #dc3545;
             vertical-align: middle;
-            margin: 0 10px;
+            margin: 7px 10px;
         }
         .nav-tabs-custom {
             border-bottom: none;
